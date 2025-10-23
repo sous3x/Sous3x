@@ -6,6 +6,7 @@ function onPaypal(){
 
 function onDiscord(){
     if(window.confirm("Voulez vous rejoindre la communauté ?")){
-        window.open("https://discord.gg/3nnkkK65")
+        window.open("https://discord.gg/eraVJJQR")
     }
+
 }
